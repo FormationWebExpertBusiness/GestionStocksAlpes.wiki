@@ -88,7 +88,7 @@ watch -cbn 0.5 php artisan insights --summary
  ```
  <br>
  
-## Errors :rage:
+## Errors 😡 
 
 > If database related cmd don't run 
 ```
