@@ -34,7 +34,7 @@ git clone https://github.com/FormationWebExpertBusiness/GestionStocksAlpes.git
 ```bash
 cd gestionStockAlpes
 ```
-### Create a .env file :page_facing_up:
+### Create a .env file 📄 
 ```sh
 cp .env.exemple .env
 ```
@@ -59,7 +59,7 @@ npm install
 php artisan key:generate
 ```
 
-### Run the livewire server :octopus:
+### Run the livewire server 🐙 
 ```bash
 npm run dev
 ```
@@ -82,7 +82,7 @@ watch -cbn 0.5 php artisan insights --summary
  
  ## Tests ⚗️
  
- ### To run tests :test_tube:
+ ### To run tests 🧪 
  ```bash
  php artisan test
  ```
