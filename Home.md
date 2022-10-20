@@ -36,7 +36,7 @@ cd gestionStockAlpes
 ```
 ### Create a .env file 📄 
 ```sh
-cp .env.exemple .env
+cp .env.example .env
 ```
 ### Build images 🐳
 ```bash
