@@ -69,7 +69,7 @@ npm run dev
  
  ## Code Sniffer 👃
  
- ## To run PhpInsights
+ ### To run PhpInsights
   ```bash
  php artisan insights
  ```
