@@ -102,21 +102,27 @@ Change the DB_HOST line in your .env to "mysql"
 <a href="https://laravel.com/docs/9.x">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
 </a>
+<br />
 <a href="https://laravel-livewire.com/docs/2.x/quickstart">
   <img src="https://img.shields.io/badge/livewire-4e56a6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire">
 </a>
+<br />
 <a href="https://tailwindui.com/documentation">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Tailwindui">
 </a>
+<br />
 <a href="https://tailwindcss.com/docs/utility-first">
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwindcss">
 </a>
+<br />
 <a href="https://flowbite.com/docs/getting-started/introduction">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Flowbite">
 </a>
+<br />
 <a href="https://phpinsights.com/get-started.html#within-laravel">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="PhpInsights">
 </a>
+<br />
 <a href="https://pestphp.com/docs/installation">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Pest">
 </a>
