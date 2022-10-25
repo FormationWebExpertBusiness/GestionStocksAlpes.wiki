@@ -116,7 +116,7 @@ Change the DB_HOST line in your .env to "mysql"
 </a>
 <br />
 <a href="https://flowbite.com/docs/getting-started/introduction">
-  <img src="https://img.shields.io/badge/Flowbite-252e42?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Flowbite">
+  <img src="https://img.shields.io/badge/Flowbite-252e42?style=for-the-badge&logo=css&logoColor=white" alt="Flowbite">
 </a>
 <br />
 <a href="https://phpinsights.com/get-started.html#within-laravel">
