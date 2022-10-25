@@ -108,7 +108,7 @@ Change the DB_HOST line in your .env to "mysql"
 </a>
 <br />
 <a href="https://tailwindui.com/documentation">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Tailwindui">
+  <img src="https://img.shields.io/badge/Tailwind_UI-0EA5E9?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwindui">
 </a>
 <br />
 <a href="https://tailwindcss.com/docs/utility-first">
@@ -116,13 +116,13 @@ Change the DB_HOST line in your .env to "mysql"
 </a>
 <br />
 <a href="https://flowbite.com/docs/getting-started/introduction">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Flowbite">
+  <img src="https://img.shields.io/badge/Flowbite-111827?style=for-the-badge&logo=laravel&logoColor=white" alt="Flowbite">
 </a>
 <br />
 <a href="https://phpinsights.com/get-started.html#within-laravel">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="PhpInsights">
+  <img src="https://img.shields.io/badge/PhpInsights-4abf8a?style=for-the-badge&logo=laravel&logoColor=white" alt="PhpInsights">
 </a>
 <br />
 <a href="https://pestphp.com/docs/installation">
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Pest">
+  <img src="https://img.shields.io/badge/PhpPest-f472b6?style=for-the-badge&logo=laravel&logoColor=white" alt="Pest">
 </a>
