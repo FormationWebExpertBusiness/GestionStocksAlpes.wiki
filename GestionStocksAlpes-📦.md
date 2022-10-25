@@ -2,6 +2,7 @@
   <img src="https://img.shields.io/badge/gitmoji-%20😜%20😍-FFDD67.svg?style=flat-square" alt="Gitmoji">
 </a>
 
+
 ## Configuration ⚙️
 
 ```
@@ -56,6 +57,9 @@ npm install
 ```bash
 php artisan key:generate
 ```
+<a href="https://gitmoji.dev">
+  <img src="https://img.shields.io/badge/gitmoji-%20😜%20😍-FFDD67.svg?style=flat-square" alt="Gitmoji">
+</a>
 
 ### Run the livewire server 🐙 
 ```bash
@@ -95,10 +99,24 @@ Change the DB_HOST line in your .env to "mysql"
 <br />
 
 ## Documentation 📚
-* [Laravel](https://laravel.com/docs/9.x)
-* [Livewire](https://laravel-livewire.com/docs/2.x/quickstart)
-* [Tailwindui](https://tailwindui.com/documentation)
-* [Tailwindcss](https://tailwindcss.com/docs/utility-first)
-* [Flowbite](https://flowbite.com/docs/getting-started/introduction)
-* [PhpInsights](https://phpinsights.com/get-started.html#within-laravel)
-* [Pest](https://pestphp.com/docs/installation)
+<a href="https://laravel.com/docs/9.x">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+</a>
+<a href="https://laravel-livewire.com/docs/2.x/quickstart">
+  <img src="https://img.shields.io/badge/livewire-4e56a6?style=for-the-badge&logo=livewire&logoColor=white" alt="Livewire">
+</a>
+<a href="https://tailwindui.com/documentation">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Tailwindui">
+</a>
+<a href="https://tailwindcss.com/docs/utility-first">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwindcss">
+</a>
+<a href="https://flowbite.com/docs/getting-started/introduction">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Flowbite">
+</a>
+<a href="https://phpinsights.com/get-started.html#within-laravel">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="PhpInsights">
+</a>
+<a href="https://pestphp.com/docs/installation">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Pest">
+</a>
