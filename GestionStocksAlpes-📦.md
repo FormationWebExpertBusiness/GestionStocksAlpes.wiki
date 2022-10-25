@@ -120,9 +120,9 @@ Change the DB_HOST line in your .env to "mysql"
 </a>
 <br />
 <a href="https://phpinsights.com/get-started.html#within-laravel">
-  <img src="https://img.shields.io/badge/PhpInsights-4abf8a?style=for-the-badge&logo=laravel&logoColor=white" alt="PhpInsights">
+  <img src="https://img.shields.io/badge/PhpInsights-4abf8a?style=for-the-badge&logo=php&logoColor=white" alt="PhpInsights">
 </a>
 <br />
 <a href="https://pestphp.com/docs/installation">
-  <img src="https://img.shields.io/badge/PhpPest-f472b6?style=for-the-badge&logo=laravel&logoColor=white" alt="Pest">
+  <img src="https://img.shields.io/badge/PhpPest-f472b6?style=for-the-badge&logo=test&logoColor=white" alt="Pest">
 </a>
