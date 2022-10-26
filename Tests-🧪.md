@@ -1,5 +1,5 @@
 ### To run Pest tests 🧪 
  ```bash
- php artisan test
+./vendor/bin/pest
  ```
  <br>
