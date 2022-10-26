@@ -1,5 +1,3 @@
-## Cmds to launch the project 🚀
-
 ### Clone the project 📋
 In ssh
 ```bash
