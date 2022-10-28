@@ -7,4 +7,9 @@
   ```bash
 watch -cbn 0.5 php artisan insights --summary
  ```
+
+ ### To run the fixer of phpinsights
+  ```bash
+php artisan insights --fix
+ ```
  <br>
